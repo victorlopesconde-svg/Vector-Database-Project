@@ -1,0 +1,31 @@
+# Virtual environment (large, machine-specific, recreated with pip)
+.venv/
+venv/
+env/
+
+# Secrets and credentials (none are used today; protects against future leaks)
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# Generated vector database (rebuilt by collection/create_collection.py)
+chroma_db/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local model cache / tokens
+.cache/
+huggingface/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/

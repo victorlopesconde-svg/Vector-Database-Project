@@ -1,0 +1,5 @@
+approach,version,hits,hit_rate_%
+semantic,before,6,100.0
+semantic,after,6,100.0
+keyword,before,5,83.3
+keyword,after (no stopwords),5,83.3

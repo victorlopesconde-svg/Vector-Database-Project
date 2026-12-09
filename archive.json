@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ml_01",
+    "text": "Supervised learning is a type of machine learning in which a model is trained on labeled examples, meaning each input comes with the correct output. The goal is to learn a function that maps inputs to outputs so it can predict labels for new, unseen data. Common tasks are classification, such as spam detection, and regression, such as house price prediction.",
+    "category": "machine_learning",
+    "source": "Summarized by the authors from the scikit-learn User Guide, section 'Supervised learning'"
+  },
+  {
+    "id": "ml_02",
+    "text": "Unsupervised learning is a type of machine learning that works with unlabeled data. Instead of predicting a known answer, the algorithm looks for hidden structure in the data, such as groups of similar items or a simpler representation of the features. Typical tasks include clustering, dimensionality reduction and anomaly detection.",
+    "category": "machine_learning",
+    "source": "Summarized by the authors from the scikit-learn User Guide, section 'Unsupervised learning'"
+  },
+  {
+    "id": "ml_03",
+    "text": "Reinforcement learning is a type of machine learning in which an agent learns by interacting with an environment. At each step the agent takes an action and receives a reward or penalty. Through trial and error, it learns a policy that maximizes the total reward over time. It is used in games, robotics and recommendation systems.",
+    "category": "machine_learning",
+    "source": "Summarized by the authors from Russell & Norvig, Artificial Intelligence: A Modern Approach, 4th ed., ch. 22"
+  },
+  {
+    "id": "ml_04",
+    "text": "Overfitting happens when a model learns the training data too well, including its noise and random details, instead of the general pattern. The model shows very high accuracy on the training set but performs poorly on new data. It is common with very complex models or small datasets, and can be reduced with more data, regularization or simpler models.",
+    "category": "machine_learning",
+    "source": "Summarized by the authors from the Google Machine Learning Crash Course, module 'Overfitting'"
+  },
+  {
+    "id": "ml_05",
+    "text": "Underfitting happens when a model is too simple to capture the underlying pattern of the data, so it performs badly on both training and test sets. It is related to the bias-variance trade-off: simple models have high bias and tend to underfit, while very flexible models have high variance and tend to overfit. A good model balances both.",
+    "category": "machine_learning",
+    "source": "Summarized by the authors from Goodfellow, Bengio & Courville, Deep Learning (2016), ch. 5"
+  },
+  {
+    "id": "ml_06",
+    "text": "A dataset is usually split into training, validation and test sets. The training set is used to fit the model, the validation set is used to tune hyperparameters and compare models, and the test set is used only at the end to estimate performance on unseen data. Using the test set during development leads to overly optimistic results.",
+    "category": "machine_learning",
+    "source": "Summarized by the authors from the Google Machine Learning Crash Course, module 'Datasets: dividing the original dataset'"
+  },
+  {
+    "id": "ml_07",
+    "text": "Cross-validation is a technique to evaluate a model more reliably. In k-fold cross-validation, the data is divided into k parts; the model is trained on k-1 parts and tested on the remaining one, repeating the process k times so every part is used for testing once. The final score is the average of the k results.",
+    "category": "machine_learning",
+    "source": "Summarized by the authors from the scikit-learn User Guide, section 'Cross-validation: evaluating estimator performance'"
+  },
+  {
+    "id": "ml_08",
+    "text": "Regularization is a set of techniques that discourage a model from becoming too complex, helping to prevent overfitting. L1 regularization (Lasso) adds a penalty proportional to the absolute value of the weights and can set some of them to zero. L2 regularization (Ridge) penalizes the squared weights, keeping them small but rarely zero.",
+    "category": "machine_learning",
+    "source": "Summarized by the authors from the scikit-learn User Guide, section 'Linear Models'"
+  },
+  {
+    "id": "ml_09",
+    "text": "Classification models are evaluated with metrics such as accuracy, precision, recall and F1-score. Accuracy is the share of correct predictions. Precision measures how many predicted positives are truly positive, while recall measures how many real positives were found. The F1-score is the harmonic mean of precision and recall, useful when classes are imbalanced.",
+    "category": "machine_learning",
+    "source": "Summarized by the authors from the scikit-learn User Guide, section 'Metrics and scoring'"
+  },
+  {
+    "id": "nn_01",
+    "text": "An artificial neuron is the basic unit of a neural network. It receives several inputs, multiplies each one by a weight, adds a bias and passes the result through an activation function to produce an output. The perceptron, proposed by Frank Rosenblatt in 1958, was one of the first models of an artificial neuron.",
+    "category": "neural_networks",
+    "source": "Summarized by the authors from Russell & Norvig, Artificial Intelligence: A Modern Approach, 4th ed., ch. 21"
+  },
+  {
+    "id": "nn_02",
+    "text": "Activation functions add non-linearity to a neural network, allowing it to learn complex patterns. Without them, stacking layers would still produce a linear model. Common examples are the sigmoid, which outputs values between 0 and 1, the hyperbolic tangent, and ReLU, which returns zero for negative inputs and the input itself for positive values.",
+    "category": "neural_networks",
+    "source": "Summarized by the authors from Goodfellow, Bengio & Courville, Deep Learning (2016), ch. 6"
+  },
+  {
+    "id": "nn_03",
+    "text": "A multilayer perceptron is a feedforward neural network with an input layer, one or more hidden layers and an output layer. Information flows in one direction, from input to output. When a network has many hidden layers, it is called a deep neural network, and the field that studies these models is known as deep learning.",
+    "category": "neural_networks",
+    "source": "Summarized by the authors from Goodfellow, Bengio & Courville, Deep Learning (2016), ch. 6"
+  },
+  {
+    "id": "nn_04",
+    "text": "Backpropagation is the algorithm used to train neural networks. After a forward pass computes the prediction and the error, backpropagation applies the chain rule of calculus to calculate how much each weight contributed to that error, moving from the output layer back to the input layer. These gradients are then used to update the weights.",
+    "category": "neural_networks",
+    "source": "Summarized by the authors from Goodfellow, Bengio & Courville, Deep Learning (2016), section 6.5"
+  },
+  {
+    "id": "nn_05",
+    "text": "Gradient descent is an optimization method that adjusts the parameters of a model step by step in the direction that reduces the loss. The learning rate controls the size of each step: if it is too high, training can diverge; if it is too low, training becomes very slow. Stochastic gradient descent updates the weights using small batches of data.",
+    "category": "neural_networks",
+    "source": "Summarized by the authors from the Google Machine Learning Crash Course, module 'Linear regression: gradient descent'"
+  },
+  {
+    "id": "nn_06",
+    "text": "A loss function measures how far the predictions of a model are from the correct values, giving a single number that training tries to minimize. Mean squared error is common in regression problems, while cross-entropy is the usual choice for classification. The choice of loss function directly affects what the model learns.",
+    "category": "neural_networks",
+    "source": "Summarized by the authors from Goodfellow, Bengio & Courville, Deep Learning (2016), ch. 6"
+  },
+  {
+    "id": "nn_07",
+    "text": "A convolutional neural network (CNN) is a type of neural network designed for grid-like data such as images. It uses convolutional layers with small filters that slide over the image to detect local patterns like edges and textures, and pooling layers that reduce the size of the representation. CNNs are widely used in image classification and object detection.",
+    "category": "neural_networks",
+    "source": "Summarized by the authors from Goodfellow, Bengio & Courville, Deep Learning (2016), ch. 9"
+  },
+  {
+    "id": "nn_08",
+    "text": "A recurrent neural network (RNN) processes sequences, such as text or time series, by keeping a hidden state that carries information from previous steps. Simple RNNs struggle with long sequences because of the vanishing gradient problem. LSTM networks solve part of this issue with gates that control what information is kept or forgotten.",
+    "category": "neural_networks",
+    "source": "Summarized by the authors from Goodfellow, Bengio & Courville, Deep Learning (2016), ch. 10"
+  },
+  {
+    "id": "nn_09",
+    "text": "Dropout is a regularization technique for neural networks. During training, it randomly turns off a fraction of the neurons in each step, forcing the network not to depend too much on any single neuron. This makes the model more robust and reduces overfitting. During inference, all neurons are used.",
+    "category": "neural_networks",
+    "source": "Summarized by the authors from Srivastava et al. (2014), 'Dropout: A Simple Way to Prevent Neural Networks from Overfitting', JMLR"
+  },
+  {
+    "id": "nlp_01",
+    "text": "Tokenization is the process of splitting text into smaller units called tokens, which can be words, parts of words or punctuation marks. Each token is then mapped to a number so that a model can process it. Modern language models use subword tokenizers, which can represent rare or new words by combining smaller pieces.",
+    "category": "nlp",
+    "source": "Summarized by the authors from Jurafsky & Martin, Speech and Language Processing, 3rd ed. draft, ch. 2"
+  },
+  {
+    "id": "nlp_02",
+    "text": "Word embeddings are dense numerical vectors that represent words so that words with similar meanings are close to each other in the vector space. They are learned from large amounts of text based on the contexts in which words appear. Word2Vec, introduced by Mikolov and colleagues in 2013, is a well-known method for creating word embeddings.",
+    "category": "nlp",
+    "source": "Summarized by the authors from Mikolov et al. (2013), 'Efficient Estimation of Word Representations in Vector Space'"
+  },
+  {
+    "id": "nlp_03",
+    "text": "Sentence embeddings represent a whole sentence or paragraph as a single vector that captures its meaning. Texts with similar meaning produce vectors that are close, even when they use different words. Similarity is often measured with cosine similarity. This is the basis of semantic search, where results are found by meaning instead of exact keywords.",
+    "category": "nlp",
+    "source": "Summarized by the authors from Reimers & Gurevych (2019), 'Sentence-BERT', and the Sentence Transformers documentation"
+  },
+  {
+    "id": "nlp_04",
+    "text": "The Transformer is a neural network architecture introduced in 2017 in the paper 'Attention Is All You Need'. It replaced recurrence with attention mechanisms, allowing all words of a sequence to be processed in parallel. This made training on large datasets much faster, and the Transformer became the foundation of modern language models such as BERT and GPT.",
+    "category": "nlp",
+    "source": "Summarized by the authors from Vaswani et al. (2017), 'Attention Is All You Need'"
+  },
+  {
+    "id": "nlp_05",
+    "text": "Self-attention is the mechanism that lets each word in a sequence look at all the other words and decide which ones are most important to understand its meaning. For each word, the model computes query, key and value vectors, and the attention weights come from comparing queries with keys. This helps the model capture context and long-distance relationships.",
+    "category": "nlp",
+    "source": "Summarized by the authors from Vaswani et al. (2017), 'Attention Is All You Need'"
+  },
+  {
+    "id": "nlp_06",
+    "text": "BERT is a language model based on the encoder part of the Transformer, released by Google in 2018. It reads text in both directions at once and is pre-trained by predicting masked words in sentences. After pre-training, BERT can be fine-tuned for tasks such as text classification, question answering and named entity recognition.",
+    "category": "nlp",
+    "source": "Summarized by the authors from Devlin et al. (2019), 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'"
+  },
+  {
+    "id": "nlp_07",
+    "text": "A large language model (LLM) is a Transformer-based model with billions of parameters, trained on huge amounts of text to predict the next token. This simple objective allows it to generate text, answer questions, summarize and write code. LLMs can also produce hallucinations, which are answers that sound convincing but are false or not supported by any source.",
+    "category": "nlp",
+    "source": "Summarized by the authors from Jurafsky & Martin, Speech and Language Processing, 3rd ed. draft, ch. 10"
+  },
+  {
+    "id": "nlp_08",
+    "text": "Retrieval-Augmented Generation (RAG) combines a search system with a language model. First, the documents most relevant to the user's question are retrieved from a knowledge base. Then these documents are added to the prompt as context, and the model generates an answer grounded in them. RAG reduces hallucinations and allows answers based on private or updated data.",
+    "category": "nlp",
+    "source": "Summarized by the authors from Lewis et al. (2020), 'Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks'"
+  },
+  {
+    "id": "nlp_09",
+    "text": "A vector database stores embeddings together with their original texts and metadata, and finds the vectors closest to a query vector. To search millions of vectors quickly, it uses approximate nearest neighbor indexes such as HNSW, which trade a small loss in accuracy for much faster queries. Chroma, Pinecone and Milvus are examples of vector databases.",
+    "category": "nlp",
+    "source": "Summarized by the authors from the Chroma documentation and Malkov & Yashunin (2018), 'Efficient and robust approximate nearest neighbor search using HNSW graphs'"
+  },
+  {
+    "id": "dm_01",
+    "text": "Knowledge Discovery in Databases (KDD) is the overall process of finding useful knowledge in large datasets. Its main steps are data selection, cleaning, transformation, data mining and interpretation of the results. Data mining is the step where algorithms are applied to extract patterns, such as groups, rules or predictive models.",
+    "category": "data_mining",
+    "source": "Summarized by the authors from Han, Kamber & Pei, Data Mining: Concepts and Techniques, 3rd ed., ch. 1"
+  },
+  {
+    "id": "dm_02",
+    "text": "Data cleaning is the step that prepares raw data before analysis. It includes handling missing values, removing duplicate records, correcting inconsistent formats and fixing errors. Missing values can be removed or filled with the mean, median or most frequent value. Poor data quality leads to poor results, a principle known as garbage in, garbage out.",
+    "category": "data_mining",
+    "source": "Summarized by the authors from Han, Kamber & Pei, Data Mining: Concepts and Techniques, 3rd ed., ch. 3"
+  },
+  {
+    "id": "dm_03",
+    "text": "Normalization rescales numerical features so they have comparable ranges. Min-max normalization transforms values to a range between 0 and 1, while standardization, also called z-score, transforms them to have mean 0 and standard deviation 1. This is important for distance-based algorithms like k-means and k-nearest neighbors, where large-scale features would dominate.",
+    "category": "data_mining",
+    "source": "Summarized by the authors from the scikit-learn User Guide, section 'Preprocessing data'"
+  },
+  {
+    "id": "dm_04",
+    "text": "K-means is a clustering algorithm that divides data into k groups. It starts with k random centroids, assigns each point to the nearest centroid, and then recalculates each centroid as the mean of its points. These steps repeat until the groups stop changing. The number k must be chosen in advance, often with the elbow method.",
+    "category": "data_mining",
+    "source": "Summarized by the authors from the scikit-learn User Guide, section 'Clustering: K-means'"
+  },
+  {
+    "id": "dm_05",
+    "text": "Hierarchical clustering builds a tree of groups called a dendrogram. In the agglomerative approach, each point starts as its own cluster and the two closest clusters are merged repeatedly until only one remains. Cutting the dendrogram at a chosen height gives the final groups, so the number of clusters does not need to be defined beforehand.",
+    "category": "data_mining",
+    "source": "Summarized by the authors from Han, Kamber & Pei, Data Mining: Concepts and Techniques, 3rd ed., ch. 10"
+  },
+  {
+    "id": "dm_06",
+    "text": "A decision tree is a model that makes predictions by asking a sequence of questions about the features, forming a tree of decisions. Each internal node tests an attribute, each branch is an answer and each leaf gives a class or value. Splits are chosen with measures such as entropy or the Gini index. Decision trees are easy to interpret.",
+    "category": "data_mining",
+    "source": "Summarized by the authors from Han, Kamber & Pei, Data Mining: Concepts and Techniques, 3rd ed., ch. 8"
+  },
+  {
+    "id": "dm_07",
+    "text": "Association rule mining finds items that frequently occur together in transactions, as in market basket analysis. A rule such as bread implies butter is evaluated by support, how often the items appear together, and confidence, how often the rule is true. The Apriori algorithm is a classic method for finding frequent itemsets.",
+    "category": "data_mining",
+    "source": "Summarized by the authors from Han, Kamber & Pei, Data Mining: Concepts and Techniques, 3rd ed., ch. 6"
+  },
+  {
+    "id": "dm_08",
+    "text": "An outlier is a data point that is very different from the rest of the data. Outliers can come from measurement errors or represent rare but important events, such as fraud. They can be detected with statistical methods like the z-score or the interquartile range, or with algorithms such as Isolation Forest. They should be analyzed before being removed.",
+    "category": "data_mining",
+    "source": "Summarized by the authors from Han, Kamber & Pei, Data Mining: Concepts and Techniques, 3rd ed., ch. 12"
+  },
+  {
+    "id": "dm_09",
+    "text": "Principal Component Analysis (PCA) is a dimensionality reduction technique. It transforms the original features into new uncorrelated variables called principal components, ordered by how much of the data variance they explain. Keeping only the first components reduces the number of features while preserving most of the information, which helps visualization and speeds up models.",
+    "category": "data_mining",
+    "source": "Summarized by the authors from the scikit-learn User Guide, section 'Decomposing signals in components: PCA'"
+  }
+]

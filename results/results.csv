@@ -1,0 +1,94 @@
+experiment,question,setting,rank,chunk_id,category,score,relevant
+a,Q1 direct,,1,ml_04,machine_learning,0.2522,True
+a,Q1 direct,,2,ml_05,machine_learning,0.4659,False
+a,Q1 direct,,3,nn_09,neural_networks,0.61,False
+a,Q2 direct,,1,dm_04,data_mining,0.1357,True
+a,Q2 direct,,2,dm_05,data_mining,0.574,False
+a,Q2 direct,,3,dm_01,data_mining,0.5978,False
+a,Q3 direct,,1,nn_04,neural_networks,0.1672,True
+a,Q3 direct,,2,nn_03,neural_networks,0.4531,False
+a,Q3 direct,,3,nn_05,neural_networks,0.5264,False
+a,Q4 direct,,1,nlp_08,nlp,0.2973,True
+a,Q4 direct,,2,nlp_05,nlp,0.5999,False
+a,Q4 direct,,3,ml_03,machine_learning,0.697,False
+a,Q5 paraphrase,,1,ml_03,machine_learning,0.6305,True
+a,Q5 paraphrase,,2,ml_09,machine_learning,0.7619,False
+a,Q5 paraphrase,,3,dm_02,data_mining,0.7719,False
+a,Q6 paraphrase,,1,dm_08,data_mining,0.7471,True
+a,Q6 paraphrase,,2,nlp_09,nlp,0.7871,False
+a,Q6 paraphrase,,3,dm_02,data_mining,0.7928,False
+a,Q7 ambiguous,,1,ml_09,machine_learning,0.6705,False
+a,Q7 ambiguous,,2,ml_07,machine_learning,0.673,False
+a,Q7 ambiguous,,3,dm_06,data_mining,0.7104,False
+a,Q8 out of scope,,1,nlp_04,nlp,0.6755,False
+a,Q8 out of scope,,2,nlp_06,nlp,0.7205,False
+a,Q8 out of scope,,3,nn_01,neural_networks,0.7893,False
+b,Q1 direct,,1,ml_04,machine_learning,2,True
+b,Q1 direct,,2,ml_08,machine_learning,2,False
+b,Q1 direct,,3,nn_06,neural_networks,2,False
+b,Q2 direct,,1,dm_04,data_mining,4,True
+b,Q2 direct,,2,dm_07,data_mining,3,False
+b,Q2 direct,,3,nn_04,neural_networks,3,False
+b,Q3 direct,,1,nn_04,neural_networks,4,True
+b,Q3 direct,,2,nn_08,neural_networks,4,False
+b,Q3 direct,,3,nn_09,neural_networks,4,False
+b,Q4 direct,,1,nlp_08,nlp,3,True
+b,Q4 direct,,2,nn_06,neural_networks,2,False
+b,Q4 direct,,3,nn_08,neural_networks,2,False
+b,Q5 paraphrase,,1,nlp_07,nlp,4,False
+b,Q5 paraphrase,,2,dm_02,data_mining,3,False
+b,Q5 paraphrase,,3,dm_06,data_mining,3,False
+b,Q6 paraphrase,,1,dm_08,data_mining,7,True
+b,Q6 paraphrase,,2,dm_02,data_mining,6,False
+b,Q6 paraphrase,,3,dm_07,data_mining,6,False
+b,Q7 ambiguous,,1,ml_07,machine_learning,3,False
+b,Q7 ambiguous,,2,nn_06,neural_networks,3,False
+b,Q7 ambiguous,,3,dm_06,data_mining,2,False
+b,Q8 out of scope,,1,nlp_06,nlp,3,False
+b,Q8 out of scope,,2,dm_01,data_mining,2,False
+b,Q8 out of scope,,3,dm_02,data_mining,2,False
+c,Q1 direct,top-1,1,ml_04,machine_learning,0.2522,True
+c,Q1 direct,top-3,1,ml_04,machine_learning,0.2522,True
+c,Q1 direct,top-3,2,ml_05,machine_learning,0.4659,False
+c,Q1 direct,top-3,3,nn_09,neural_networks,0.61,False
+c,Q1 direct,top-5,1,ml_04,machine_learning,0.2522,True
+c,Q1 direct,top-5,2,ml_05,machine_learning,0.4659,False
+c,Q1 direct,top-5,3,nn_09,neural_networks,0.61,False
+c,Q1 direct,top-5,4,ml_08,machine_learning,0.6576,False
+c,Q1 direct,top-5,5,ml_07,machine_learning,0.7223,False
+c,Q7 ambiguous,top-1,1,ml_09,machine_learning,0.6705,False
+c,Q7 ambiguous,top-3,1,ml_09,machine_learning,0.6705,False
+c,Q7 ambiguous,top-3,2,ml_07,machine_learning,0.673,False
+c,Q7 ambiguous,top-3,3,dm_06,data_mining,0.7104,False
+c,Q7 ambiguous,top-5,1,ml_09,machine_learning,0.6705,False
+c,Q7 ambiguous,top-5,2,ml_07,machine_learning,0.673,False
+c,Q7 ambiguous,top-5,3,dm_06,data_mining,0.7104,False
+c,Q7 ambiguous,top-5,4,nlp_07,nlp,0.7978,False
+c,Q7 ambiguous,top-5,5,ml_06,machine_learning,0.8134,False
+d,Q7 ambiguous,none,1,ml_09,machine_learning,0.6705,False
+d,Q7 ambiguous,none,2,ml_07,machine_learning,0.673,False
+d,Q7 ambiguous,none,3,dm_06,data_mining,0.7104,False
+d,Q7 ambiguous,machine_learning,1,ml_09,machine_learning,0.6705,False
+d,Q7 ambiguous,machine_learning,2,ml_07,machine_learning,0.673,False
+d,Q7 ambiguous,machine_learning,3,ml_06,machine_learning,0.8134,False
+d,Q7 ambiguous,neural_networks,1,nn_06,neural_networks,0.866,False
+d,Q7 ambiguous,neural_networks,2,nn_04,neural_networks,0.9242,False
+d,Q7 ambiguous,neural_networks,3,nn_02,neural_networks,0.9488,False
+improvement,Q1 direct,,1,ml_04,machine_learning,1,True
+improvement,Q1 direct,,2,ml_08,machine_learning,1,False
+improvement,Q1 direct,,3,nn_09,neural_networks,1,False
+improvement,Q2 direct,,1,dm_04,data_mining,3,True
+improvement,Q2 direct,,2,dm_03,data_mining,2,False
+improvement,Q2 direct,,3,dm_07,data_mining,1,False
+improvement,Q3 direct,,1,nn_04,neural_networks,3,True
+improvement,Q3 direct,,2,nn_08,neural_networks,2,False
+improvement,Q3 direct,,3,nn_09,neural_networks,2,False
+improvement,Q4 direct,,1,nlp_08,nlp,3,True
+improvement,Q5 paraphrase,,1,dm_08,data_mining,1,False
+improvement,Q6 paraphrase,,1,dm_02,data_mining,1,False
+improvement,Q6 paraphrase,,2,dm_03,data_mining,1,False
+improvement,Q6 paraphrase,,3,dm_08,data_mining,1,True
+improvement,Q7 ambiguous,,1,ml_07,machine_learning,2,False
+improvement,Q7 ambiguous,,2,dm_06,data_mining,1,False
+improvement,Q7 ambiguous,,3,ml_01,machine_learning,1,False
+improvement,Q8 out of scope,,1,nlp_06,nlp,1,False
